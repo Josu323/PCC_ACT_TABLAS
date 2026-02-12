@@ -1,0 +1,96 @@
+p{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif ;
+
+}
+h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+table{
+    border-collapse: collapse;
+    margin: auto;
+    width: 90%;
+}
+td{
+    text-align: center;
+}
+tr,td,table{
+    border: 1px solid black;
+}
+tr{
+    height: 40px;
+}
+td{
+    width: 10%;
+}
+#p2{
+    text-align:center
+}
+#t2{
+    width: 30%;
+    margin-left: 10%;
+    margin-right: auto;
+    border-collapse: collapse;
+}
+.pie{
+    text-align: right;
+}
+#tr{
+    width: 100%;
+}
+.td1 th{
+    background-color: black;
+    color: white;
+}
+#1{
+    background-color: aqua;
+}
+.bei{
+    background-color: burlywood;
+}
+.ver{
+    background-color: limegreen
+}
+.piel{
+    background-color: sandybrown;
+}
+.azu{
+    background-color:darkblue;
+    color: white;
+}
+.cel{
+    background-color: cadetblue;
+}
+.roj{
+    background-color: red;
+}
+.neg{
+    background-color: black;
+    color: white;
+}
+.a1 tr,td{
+    vertical-align: top;
+}
+#im1{
+    width: 250px;
+    height: 180px;
+}
+#im2{
+    width: 250px;
+    height: 180px;
+}
+#im3{
+    width: 250px;
+    height: 180px;
+}
+#t4{
+    background-color: red;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn-regresar{
+    width: 120px;
+    height: auto;
+    display: block;
+}
